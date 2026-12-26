@@ -1,0 +1,5 @@
+import {
+  "goodgoodstudy786/cn-lunar" @lunar,
+}
+
+pkgtype(kind: "executable")
